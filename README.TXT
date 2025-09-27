@@ -15,3 +15,44 @@ Create a MusicOrganizer object on the object bench.
 Use its methods to add, remove, and play files. The listAllFiles
 method prints a list of the collection.
 
+Part 3 
+
+21. Yes it works.
+
+22. it works.
+    arrayLis1.getFirst()
+    "heyyyy"   (String)
+    
+23. Done
+
+24. public void listWithIndex() {
+        int position = 0;
+        for(String filename : files) {
+            System.out.println(position + ": " + filename);
+            position++;
+        }
+      }
+      
+25. Done.
+
+26. public void listMatching(String searchString){
+        boolean found = false;
+        for(String filename : files) {
+            if(filename.contains(searchString)) {
+                // A match.
+                System.out.println(filename);
+                found = true;
+            }
+        }   if(!found) {
+            System.out.println("No matches found");
+        }
+    }
+    
+27. public void playSampleByArtist(String artist)
+    {
+        for (String filename : files) {
+            // Play a 15-second sample of this track
+            player.playSample(filename);
+        }
+        
+28. for (Track track : trackList)

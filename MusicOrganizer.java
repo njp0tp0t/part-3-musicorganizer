@@ -131,4 +131,34 @@ public class MusicOrganizer
         }
         return valid;
     }
-}
+    
+    public void listWithIndex() {
+        int position = 0;
+        for(String filename : files) {
+            System.out.println(position + ": " + filename);
+            position++;
+        }
+      }
+      
+    public void listMatching(String searchString){
+        boolean found = false;
+        for(String filename : files) {
+            if(filename.contains(searchString)) {
+                // A match.
+                System.out.println(filename);
+                found = true;
+            }
+        }   if(!found) {
+            System.out.println("No matches found");
+        }
+    }
+    
+    public void playSampleByArtist(String artist)
+    {
+        for (String filename : files) {
+            // Play a 15-second sample of this track
+            player.playSample(filename);
+        }
+    }
+    }
+
